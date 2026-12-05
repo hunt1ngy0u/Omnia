@@ -1,0 +1,6 @@
+Pihak ketiga yang dipakai di Omnia
+
+- Ikon UI: Lucide (https://github.com/lucide-icons/lucide), lisensi ISC. Lihat LUCIDE-LICENSE.txt.
+- Font Mandarin: Noto Sans SC (subset), SIL Open Font License 1.1. Lihat fonts/NotoSansSC-OFL.txt.
+- Logo cangkir Ko-fi di kartu dukungan: glyph dari Simple Icons (https://github.com/simple-icons/simple-icons), CC0 1.0.
+  "Ko-fi" dan logonya adalah merek dagang pemiliknya; dipakai di sini hanya untuk mengarahkan ke halaman Ko-fi pengembang.
