@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Omnia - Pomodoro Timer",
-  "version": "1.0.0",
-  "description": "Pomodoro timer lucu dengan burung kecil: fokus, istirahat pendek, istirahat panjang, pilihan suara notifikasi, mode terang dan gelap.",
+  "name": "Omnia - Cute Pomodoro Timer",
+  "version": "0.1.0",
+  "description": "A cute Pomodoro timer featuring an adorable little bird companion, with dedicated focus sessions, short breaks, and long breaks. Customize your notification sounds and switch between light and dark mode for a cozy and enjoyable productivity experience.",
   "action": {
     "default_title": "Omnia",
     "default_popup": "popup.html",
