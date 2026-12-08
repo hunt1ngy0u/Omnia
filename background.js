@@ -128,7 +128,7 @@ async function updateBadge() {
   const s = await getState();
   const colors = { focus: '#4DB88A', short: '#F2A93B', long: '#8E7FEA' };
   chrome.action.setBadgeBackgroundColor({ color: colors[s.mode] });
-  chrome.action.setBadgeText({ text: s.status === 'running' ? '●' : s.status === 'paused' ? 'II' : '' });
+  chrome.action.setBadgeText({ text: s.status === 'running' ? '▶\uFE0E' : s.status === 'paused' ? 'II' : '' });
 }
 
 chrome.storage.onChanged.addListener((changes) => {
