@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://files.catbox.moe/2yir6s.png" alt="Omnia — Finch-inspired Pomodoro timer" width="100%">
+  <img src="assets/header.png" alt="Omnia" width="100%">
 </p>
 
 <h1 align="center">Omnia</h1>
