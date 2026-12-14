@@ -5,7 +5,7 @@
 <h1 align="center">Omnia</h1>
 
 <p align="center">
-  A cute, Finch-inspired Pomodoro timer for Chrome, with a little bird companion.<br>
+  A cute, Pomodoro timer for Chrome, with a little bird companion.<br>
   Keeps running when you close the popup. Free, offline, and no data leaves your browser.
 </p>
 
@@ -37,6 +37,7 @@
 ## Features
 
 **Timer**
+
 - One-click Focus, Short break and Long break countdowns with a circular progress ring.
 - Keeps running with the popup closed, and stays accurate after sleep or a browser restart, because remaining time is always derived from the real clock.
 - Phases advance automatically (Focus → break → Focus) with a notification and a sound at every change.
@@ -46,6 +47,7 @@
 - Reset restores the current phase; pressing Reset again returns to the session start.
 
 **Companion and look**
+
 - A small bird that reacts to the state: alert while focusing, happy on break, asleep when paused, neutral when idle, plus a speech bubble with short encouraging messages.
 - Chunky, rounded Finch-style buttons with a pressed effect.
 - Pastel theme with a colour per phase: **green** Focus, **amber** Short break, **purple** Long break.
@@ -53,19 +55,23 @@
 - Animated Lucide icons, disabled automatically when your system asks for reduced motion.
 
 **Sound and notifications**
+
 - Seven notification sounds: crystal chime, bell, birdsong, marimba, droplet, digital, and silent. All are synthesized, with no audio files.
 - Volume control, with a preview when you pick a sound or release the slider.
 - Sounds also play when the popup is closed. "Silent" mutes sound only; notifications still appear.
 - Notification text says which round finished or started, and has a distinct message when the whole session is complete.
 
 **Tasks**
+
 - A separate Tasks tab with a simple to-do list: add, edit in place, complete with an animated checkmark (tap again to undo before it disappears), and reorder by dragging or with the arrow keys.
 - Up to 50 tasks of 100 characters each, stored locally.
 
 **Languages**
+
 - English (default), Bahasa Indonesia and Simplified Chinese (简体中文), with a flag beside each option.
 
 **Accessibility**
+
 - Accessible labels on buttons, visible keyboard focus, and reduced-motion support.
 
 ## Install
@@ -108,31 +114,31 @@ Short break 1 → Focus 1 → Short break 2 → Focus 2 → … → Focus N → 
 
 ## Usage
 
-| Action | What it does |
-| --- | --- |
-| **Start** | Starts the current phase. |
-| **Pause / Resume** | Pauses, then resumes from the exact remaining time. |
-| **Reset** | Restores the current phase to its full duration. If it is already full and you are not at the session start, goes back to the session start. |
-| **Rounds stepper** | Sets the number of rounds (1–8). Only available while the timer is idle. |
-| **Reverse Pomodoro** | Header button and Settings switch. Only changeable while idle; it restarts the session. |
-| **Count up** | Switches the display between counting down and counting up. It does not change how the timer runs. |
-| **Theme toggle** | Switches light and dark mode. |
-| **Timer / Tasks tabs** | Switches between the timer and the to-do list. The last open tab is remembered. |
+| Action                 | What it does                                                                                                                                 |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Start**              | Starts the current phase.                                                                                                                    |
+| **Pause / Resume**     | Pauses, then resumes from the exact remaining time.                                                                                          |
+| **Reset**              | Restores the current phase to its full duration. If it is already full and you are not at the session start, goes back to the session start. |
+| **Rounds stepper**     | Sets the number of rounds (1–8). Only available while the timer is idle.                                                                     |
+| **Reverse Pomodoro**   | Header button and Settings switch. Only changeable while idle; it restarts the session.                                                      |
+| **Count up**           | Switches the display between counting down and counting up. It does not change how the timer runs.                                           |
+| **Theme toggle**       | Switches light and dark mode.                                                                                                                |
+| **Timer / Tasks tabs** | Switches between the timer and the to-do list. The last open tab is remembered.                                                              |
 
 The toolbar badge shows a play symbol while running and a pause marker while paused, coloured per phase. A Ko-fi button sits in the popup header.
 
 ## Settings
 
-| Setting | Default | Limits |
-| --- | --- | --- |
-| Focus duration | 25 min | 1–180 min |
-| Short break | 5 min | 1–60 min |
-| Long break | 15 min | 1–120 min |
-| Rounds | 4 | 1–8 |
-| Sound | Crystal chime | 7 options, including silent |
-| Volume | — | Slider, with preview on release |
-| Language | English | English, Bahasa Indonesia, 简体中文 |
-| Theme | System preference | Light / dark |
+| Setting        | Default           | Limits                              |
+| -------------- | ----------------- | ----------------------------------- |
+| Focus duration | 25 min            | 1–180 min                           |
+| Short break    | 5 min             | 1–60 min                            |
+| Long break     | 15 min            | 1–120 min                           |
+| Rounds         | 4                 | 1–8                                 |
+| Sound          | Crystal chime     | 7 options, including silent         |
+| Volume         | —                 | Slider, with preview on release     |
+| Language       | English           | English, Bahasa Indonesia, 简体中文 |
+| Theme          | System preference | Light / dark                        |
 
 Out-of-range durations are clamped automatically. A changed duration applies immediately when the timer is idle on that phase.
 
@@ -140,12 +146,12 @@ Out-of-range durations are clamped automatically. A changed duration applies imm
 
 Omnia asks for the minimum:
 
-| Permission | Why |
-| --- | --- |
-| `alarms` | Schedules the end of each phase, so it fires even when the popup is closed. |
-| `storage` | Saves timer state, settings and tasks locally. |
-| `notifications` | Shows an alert whenever a phase changes. |
-| `offscreen` | Lets the background play the end-of-phase sound with the popup closed. |
+| Permission      | Why                                                                         |
+| --------------- | --------------------------------------------------------------------------- |
+| `alarms`        | Schedules the end of each phase, so it fires even when the popup is closed. |
+| `storage`       | Saves timer state, settings and tasks locally.                              |
+| `notifications` | Shows an alert whenever a phase changes.                                    |
+| `offscreen`     | Lets the background play the end-of-phase sound with the popup closed.      |
 
 - No host permissions, no analytics, no accounts, no network requests by the extension's own logic.
 - All settings and tasks stay in your browser (`chrome.storage.local`).
@@ -247,6 +253,5 @@ Omnia is free. If you enjoy it, a voluntary donation on Ko-fi helps keep it grow
 - Ko-fi cup logo: glyph from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0 1.0). "Ko-fi" and its logo are trademarks of their owner and are used only to link to the developer's Ko-fi page.
 - Chinese font: Noto Sans SC (subset), under the SIL Open Font License 1.1 (`fonts/NotoSansSC-OFL.txt`).
 - Latin font: Nunito (SIL Open Font License), currently loaded from Google Fonts, to be bundled.
-- Inspired by the [Finch](https://finchcare.com) self-care app. Omnia is an independent project and is not affiliated with Finch.
 
 Omnia's own code is released under the [MIT License](./LICENSE). The third-party components listed above keep their own licences.
