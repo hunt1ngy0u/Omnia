@@ -253,5 +253,6 @@ Omnia is free. If you enjoy it, a voluntary donation on Ko-fi helps keep it grow
 - Ko-fi cup logo: glyph from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0 1.0). "Ko-fi" and its logo are trademarks of their owner and are used only to link to the developer's Ko-fi page.
 - Chinese font: Noto Sans SC (subset), under the SIL Open Font License 1.1 (`fonts/NotoSansSC-OFL.txt`).
 - Latin font: Nunito (SIL Open Font License), currently loaded from Google Fonts, to be bundled.
+- Header image made with [ShotCandy](https://shotcandy.app).
 
 Omnia's own code is released under the [MIT License](./LICENSE). The third-party components listed above keep their own licences.
